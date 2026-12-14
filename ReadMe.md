@@ -29,68 +29,26 @@
 
 > We can maintain a conversation, switch models through configuration, stream responses and handle unavailable model servers without crashing.
 
-### Agent Foundation
-
-| Tool | Function |
-|---|---|
-| `get_current_time` | Get system time |
-| `calculate` | Perform supported mathematical operations |
-| `list_directory` | List accessible files |
-| `get_file_info` | Return file metadata |
-
-> The model can select tools without being explicitly told which tool to use, chain multiple tool calls and correctly interpret their results.
-
-### Code Explorer
-
-| Tool | Purpose |
-|---|---|
-| `list_files` | Explore project structure |
-| `read_file` | Read file contents |
-| `search_files` | Search for text or patterns |
-| `read_lines` | Read specific sections of large files |
-| `get_project_tree` | Understand repository layout |
-| `get_git_diff` | Inspect existing changes |
-
-> The agent can independently explore multiple related source files and provide an accurate, evidence-based explanation.
-
-### Coding Assistant
-
-Introduce file creation, targeted code replacement, patch application, diff previews, modification approval, and protection against accidental overwrites.
-
-> The agent can independently identify a problem, propose a modification, show the changes, and apply them after approval without touching unrelated files.
-
-### Programming Agent
-
-Enable an iterative development and debugging workflow.
-
-### Intelligence and efficiency
-
-| Feature | Benefit |
-|---|---|
-| `AGENTS.md` support | Understand project-specific instructions |
-| Persistent conversations | Resume previous work |
-| Context budgeting | Avoid exceeding context limits |
-| Repository indexing | Locate relevant code efficiently |
-| Conversation summarization | Reduce context consumption |
-| Tool output truncation | Avoid filling context with unnecessary data |
-| Task tracking | Maintain progress on complex tasks |
-| Model-specific configurations | Adapt to different model capabilities |
-| Response caching | Avoid unnecessary repeated work where appropriate |
-| Model evaluation | Compare local LLMs using identical tasks |
-
-### Beyond coding
-
-| Tool | Capability |
-|---|---|
-| `fetch_url` | Retrieve webpage content |
-| `extract_text` | Remove irrelevant HTML content |
-| `extract_links` | Discover related pages |
-| `browser_navigate` | Open a webpage |
-| `browser_click` | Interact with page elements |
-| `browser_type` | Enter text |
-| `browser_screenshot` | Capture page appearance |
-
 ## Proposed technology stack
+
+| Area | Finalized decision | Purpose |
+|---|---|---|
+| Language | Python 3.12+ | Core application development |
+| IDE | VS Code | Development and debugging |
+| Version control | Git | Source control and release management |
+| Virtual environment | `venv` | Project dependency isolation |
+| Package manager | `pip` | Dependency installation |
+| Package configuration | `pyproject.toml` | Project metadata, dependencies and entry points |
+| HTTP library | HTTPX | Communication with LLM servers |
+| Terminal rendering | Rich | Terminal formatting and Markdown rendering |
+| CLI argument handling | `argparse` | Command-line arguments |
+| Testing framework | pytest | Automated testing |
+| Configuration format | TOML | Human-readable application configuration |
+| Initial execution model | Synchronous | Simpler implementation and debugging |
+| LLM API | OpenAI-compatible | Provider-independent communication |
+| Local inference server | **LM Studio** | Local model hosting and inference |
+| CLI command | `wrangler` | Application entry point |
+| Agent framework | Custom implementation | Full control over agent behaviour |
 
 | Requirement | Technology | Introduced |
 |---|---|---|
@@ -113,3 +71,48 @@ Enable an iterative development and debugging workflow.
 
 ## Completed RoadMap
 
+| Release | Name | Expected outcome |
+|---|---|---|
+| v0.1.0 | CLI Foundation | Functional local LLM chat application |
+| v0.2.0 | Agent Foundation | Autonomous tool selection and execution |
+| v0.3.0 | Code Explorer | Read-only codebase understanding |
+| v0.4.0 | Coding Assistant | Controlled code modifications |
+| v0.5.0 | Programming Agent | Iterative programming, testing and debugging |
+| v0.6.0 | Project Awareness | Persistent sessions and project instructions |
+| v0.7.0 | Context Intelligence | Efficient context and repository management |
+| v0.8.0 | Research Agent | Web access and content analysis |
+| v0.9.0 | Browser Agent | Interactive browser integration |
+| v1.0.0 | Extensible Agent Platform | Stable, configurable agent platform |
+
+## Rules for future development
+
+- Understand before abstracting. Implement a simple solution before introducing unnecessary abstractions.
+- Avoid premature optimization. Measure performance before optimizing.
+- Avoid unnecessary dependencies. Introduce libraries when they provide meaningful benefits.
+- Separate model limitations from harness limitations. A weak model response does not necessarily indicate an application defect.
+- Test without an LLM wherever possible. Keep deterministic application tests independent of inference.
+- Control scope creep. Record new ideas in the backlog rather than expanding an active release unnecessarily.
+- Learn through implementation. Explain new Python concepts as we encounter them, using JavaScript and Apex comparisons where useful.
+- Keep the user in control. The agent should never silently expand its permissions.
+- Maintain documentation alongside implementation. Documentation should reflect the actual application.
+- Release working software. Every release should deliver a meaningful, usable capability.
+
+## End-of-session handover
+
+```text
+Generate an end-of-session handover for LLM Wrangler.
+
+Include:
+- Current release and development task.
+- Work completed during this session.
+- Files created or modified.
+- Architectural and technical decisions.
+- Python and LLM engineering concepts learned.
+- Tests performed and their results.
+- Outstanding issues and blockers.
+- Remaining tasks.
+- Exact next development step.
+- Required updates to project documentation.
+
+Distinguish completed and verified work from proposed or untested work. Keep the handover concise but sufficient for another conversation or AI coding assistant to resume development without relying on this conversation.
+```
