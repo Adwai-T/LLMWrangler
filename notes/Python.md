@@ -155,3 +155,21 @@ def main(argv: list[str] | None = None) -> int:
 
 `capsys` is a built-in pytest fixture that captures output written to standard output and standard error.
 
+## Data Structures
+
+### Dict
+
+Accessing dict values ->
+
+`data.data[0].id` js  would be `data["data"][0]["id"]`.
+
+The difference between direct dictionary access and `.get()`
+
+| Expression | Behavior if key doesn't exist |
+|---|---|
+| `data["usage"]` | Raises `KeyError` |
+| `data.get("usage")` | Returns `None` |
+| `data.get("usage", {})` | Returns the supplied default value |
+
+Example Usage - `print("Input tokens:", usage.get("prompt_tokens", "Unavailable"))`
+
