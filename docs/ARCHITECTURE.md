@@ -1,10 +1,10 @@
 # LLM Wrangler — Architecture
 
-Status: proposed design, not an as-built description. No implementation inspected as of 2026-12-14. Update the current-state section only when actual files and behavior are shared.
+Status: target design remains proposed. Current state updated 2026-12-15 from user-reported folder listing, installation and test output, not independent source inspection.
 
 ## Current state
 
-Unknown. v0.1 design is the starting point; future components below are not required on day one.
+Initial installable CLI foundation demonstrated. Reported files: `pyproject.toml`, `src/wrangler/__init__.py`, `src/wrangler/__main__.py`, `src/wrangler/cli.py`, `tests/test_cli.py`. T02 guidance uses setuptools and routes `wrangler` and `python -m wrangler` to `cli.main`, with argparse help/version and installed metadata for version. Both launch routes and one unit test demonstrated. Provider, chat, streaming and tool components are not yet verified or claimed implemented.
 
 ## Target component relationships
 

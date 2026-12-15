@@ -6,6 +6,10 @@ Baseline: 2026-12-14. Cloud chat and manual sharing are the approved collaborati
 
 You are the developer, owner and tester. ChatGPT is the architect, pair-programming mentor, reviewer and documentation drafter. Use VS Code, terminal and Git yourself. No external ChatGPT integration, Codex, Work mode, local-folder access or scheduled monitoring is needed. Private remote Git is optional for your own cross-device synchronization; do not connect it to ChatGPT. The agent application itself uses LM Studio; this is separate from the cloud ChatGPT Project.
 
+## Development shell (approved 2026-12-15)
+
+Use Git Bash in the VS Code integrated terminal by default. Prefer portable Python/Git commands, with OS-specific activation instructions where required. On Windows Git Bash: `source .venv/Scripts/activate`; on Linux Bash: `source .venv/bin/activate`; in PowerShell: `./.venv/Scripts/Activate.ps1` (subject to execution policy). Bash uses `echo $?` for numeric exit status; PowerShell uses `$LASTEXITCODE` for native commands. Introduce other terminal tools only if justified. Git Bash is not a Linux compatibility test.
+
 ## Start a session
 
 1. Open the existing cloud release chat (or create one if the old chat becomes unwieldy).

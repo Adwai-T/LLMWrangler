@@ -19,6 +19,15 @@ JavaScript generally isolates dependencies by project directory. Python generall
 
 ### Create Virtual environment
 
+| Terminal | Activation command |
+|---|---|
+| Git Bash — Windows | `source .venv/Scripts/activate` |
+| Bash — Linux | `source .venv/bin/activate` |
+| PowerShell | `.\.venv\Scripts\Activate.ps1` |
+| CMD | `.venv\Scripts\activate.bat` |
+
+#### VE in cli
+
 ```bash
 # Create
 py -3.15 -m venv .venv
@@ -114,4 +123,35 @@ python -m pip install -e
 | `where python` | Check executable resolution | Troubleshooting |
 | `python -m pip install -e .` | Install our project in editable mode | Initial project setup |
 | `python -m pytest` | Run automated tests | Frequently, later |
+
+## Function
+
+```py
+def main(argv: list[str] | None = None) -> int:
+```
+
+| Syntax | Meaning |
+|---|---|
+| `def` | Declare a function |
+| `main` | Function name |
+| `argv` | Function parameter |
+| `list[str]` | List containing strings |
+| `\| None` | Parameter can also be `None` |
+| `= None` | Default parameter value |
+| `-> int` | Expected return type |
+
+## PyTest
+
+> Run pytest `python -m pytest -v`.
+
+| Apex | Python pytest |
+|---|---|
+| `@isTest` | Functions beginning with `test_` |
+| `System.assertEquals()` | `assert` |
+| Test framework utilities | Fixtures |
+| `Test.startTest()` | No direct equivalent required for ordinary unit tests |
+
+### `capsys`
+
+`capsys` is a built-in pytest fixture that captures output written to standard output and standard error.
 

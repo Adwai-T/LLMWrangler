@@ -20,10 +20,13 @@ Baseline: 2026-12-14. Approved decisions reflect the project discussion; proposa
 | D14 | Proposed | Detailed future release specifications and QA thresholds | Structured roadmap; review before implementation |
 | D15 | Proposed | Configuration precedence, provider event contracts, data storage and isolation details | Resolve in relevant release rather than overdesign early |
 
+| D16 | Approved 2026-12-15 | Git Bash in VS Code as default development shell; other tools only when needed | Transferable Bash skills; Windows native Python remains in use; no extra terminal or WSL required |
+| D17 | Implemented choice 2026-12-15 | Setuptools editable packaging; distribution metadata for version (per T02 guidance) | Simple installable CLI and one version source; installation verified, exact file contents not independently inspected |
+
 ## Pending technical decisions
 
 - Initial model and actual LM Studio version/endpoint; supported tool-call format and streaming fields.
-- Package build backend, configuration precedence, file locations and logging defaults (v0.1).
+- Configuration precedence, file locations and logging defaults (v0.1).
 - Schema validation approach and model capability handling (v0.2).
 - Workspace path policy and ignore behavior (v0.3), patch representation/approval semantics (v0.4).
 - Process isolation, command policy and cancellation on each supported OS (v0.5).

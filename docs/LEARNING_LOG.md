@@ -1,6 +1,6 @@
 # Python and LLM Engineering Learning Log
 
-The developer already knows JS and Apex. Skip basic programming fundamentals; learn these concepts in the relevant implementation. All topics below are planned, not completed. Add a note or small code reference when actually practiced.
+The developer already knows JS and Apex. Skip basic programming fundamentals; learn these concepts in the relevant implementation. The table is a learning plan; practiced concepts are recorded separately below. Add a note or small code reference when actually practiced.
 
 | Release | Python focus | LLM / software engineering focus |
 |---|---|---|
@@ -18,6 +18,12 @@ The developer already knows JS and Apex. Skip basic programming fundamentals; le
 ## Quick mapping from prior experience
 
 JS object/Map -> Python dict; Array -> list; null -> None; template literal -> f-string; try/catch -> try/except; async/await exists but event loop semantics differ; iterable/generator -> iterator protocol and yield; interface -> Protocol or abstract base class depending on need; Jest -> pytest; package.json -> pyproject.toml (not a one-to-one equivalent); fetch -> HTTPX. Use examples in the current feature, not detached courses.
+
+## M01 — topics practiced or discussed (2026-12-15)
+
+- T01: venv isolation, absolute activation paths and recreation after moving a project, interpreter selection, Bash vs PowerShell. Environment verified by user output.
+- T02: pyproject metadata, build backend, editable install, distribution versus import name, `__init__.py`, `__main__.py`, entry points, argparse, type hints, f-strings, exit status, pytest and `capsys`. Installation, CLI and one test demonstrated. Exact code and individual conceptual mastery not independently verified.
+- Next: HTTPX, HTTP status, JSON request/response and actual LM Studio inference.
 
 ## Session entry
 

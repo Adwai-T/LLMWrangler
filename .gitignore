@@ -1,2 +1,31 @@
-.sf
-.venv
+# Python virtual environments
+.venv/
+.venv_backup/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Packaging
+build/
+dist/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Developer tools
+.ruff_cache/
+.mypy_cache/
+
+# Salesforce tooling
+.sf/
+.sfdx/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+config.local.toml
